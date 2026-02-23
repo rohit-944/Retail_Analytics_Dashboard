@@ -1,0 +1,31 @@
+product_id,product_name,category,sub_category,price,cost
+PROD0001,Laptops - Electronics,Electronics,Laptops,675.62,278.86
+PROD0002,Smartphones - Electronics,Electronics,Smartphones,1195.3,701.54
+PROD0003,Tablets - Electronics,Electronics,Tablets,455.22,267.1
+PROD0004,Headphones - Electronics,Electronics,Headphones,425.39,204.94
+PROD0005,Cameras - Electronics,Electronics,Cameras,1015.18,561.56
+PROD0006,Smart Watches - Electronics,Electronics,Smart Watches,1182.67,625.84
+PROD0007,Men's Shirts - Clothing,Clothing,Men's Shirts,73.63,44.07
+PROD0008,Women's Dresses - Clothing,Clothing,Women's Dresses,70.6,40.52
+PROD0009,Jeans - Clothing,Clothing,Jeans,112.54,53.47
+PROD0010,Jackets - Clothing,Clothing,Jackets,94.62,50.37
+PROD0011,Shoes - Clothing,Clothing,Shoes,83.14,44.12
+PROD0012,Accessories - Clothing,Clothing,Accessories,67.82,29.55
+PROD0013,Furniture - Home & Garden,Home & Garden,Furniture,311.18,157.39
+PROD0014,Bedding - Home & Garden,Home & Garden,Bedding,368.36,163.75
+PROD0015,Kitchen - Home & Garden,Home & Garden,Kitchen,151.04,61.1
+PROD0016,Decor - Home & Garden,Home & Garden,Decor,239.51,128.07
+PROD0017,Outdoor - Home & Garden,Home & Garden,Outdoor,313.33,158.67
+PROD0018,Appliances - Home & Garden,Home & Garden,Appliances,397.01,178.46
+PROD0019,Fitness Equipment - Sports,Sports,Fitness Equipment,126.92,57.77
+PROD0020,Cycling - Sports,Sports,Cycling,215.61,117.51
+PROD0021,Camping - Sports,Sports,Camping,91.93,51.66
+PROD0022,Water Sports - Sports,Sports,Water Sports,137.89,76.28
+PROD0023,Team Sports - Sports,Sports,Team Sports,207.56,83.67
+PROD0024,Apparel - Sports,Sports,Apparel,105.91,44.5
+PROD0025,Fiction - Books,Books,Fiction,13.34,6.93
+PROD0026,Non-Fiction - Books,Books,Non-Fiction,30.08,12.32
+PROD0027,Business - Books,Books,Business,31.01,14.9
+PROD0028,Self-Help - Books,Books,Self-Help,18.36,8.14
+PROD0029,Biography - Books,Books,Biography,34.09,14.02
+PROD0030,Educational - Books,Books,Educational,25.1,11.49

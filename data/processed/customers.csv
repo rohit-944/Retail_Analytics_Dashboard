@@ -1,0 +1,501 @@
+customer_id,customer_name,email,signup_date,city,state,country
+CUST00001,James Jones,user0@email.com,2021-05-16 00:00:00,Dallas,Texas,United States
+CUST00002,Mary Rodriguez,user1@email.com,2020-06-27 00:00:00,Jacksonville,Florida,United States
+CUST00003,James Johnson,user2@email.com,2021-03-23 00:00:00,San Diego,California,United States
+CUST00004,Elizabeth Smith,user3@email.com,2023-02-23 00:00:00,Charlotte,North Carolina,United States
+CUST00005,Michael Brown,user4@email.com,2022-07-08 00:00:00,Greensboro,North Carolina,United States
+CUST00006,James Williams,user5@email.com,2023-11-30 00:00:00,Aurora,Illinois,United States
+CUST00007,Robert Williams,user6@email.com,2021-03-16 00:00:00,Pittsburgh,Pennsylvania,United States
+CUST00008,Mary Miller,user7@email.com,2020-07-17 00:00:00,Austin,Texas,United States
+CUST00009,Elizabeth Jones,user8@email.com,2020-03-29 00:00:00,Allentown,Pennsylvania,United States
+CUST00010,William Johnson,user9@email.com,2022-02-14 00:00:00,Atlanta,Georgia,United States
+CUST00011,Robert Martinez,user10@email.com,2022-01-10 00:00:00,Greensboro,North Carolina,United States
+CUST00012,Mary Smith,user11@email.com,2023-09-16 00:00:00,New York City,New York,United States
+CUST00013,Mary Brown,user12@email.com,2020-07-25 00:00:00,Aurora,Illinois,United States
+CUST00014,Linda Garcia,user13@email.com,2020-11-29 00:00:00,Aurora,Illinois,United States
+CUST00015,Patricia Jones,user14@email.com,2023-12-08 00:00:00,Allentown,Pennsylvania,United States
+CUST00016,Elizabeth Williams,user15@email.com,2022-12-29 00:00:00,Dallas,Texas,United States
+CUST00017,Linda Miller,user16@email.com,2021-07-06 00:00:00,Orlando,Florida,United States
+CUST00018,James Brown,user17@email.com,2020-03-06 00:00:00,Pittsburgh,Pennsylvania,United States
+CUST00019,Robert Johnson,user18@email.com,2021-03-08 00:00:00,Cincinnati,Ohio,United States
+CUST00020,Patricia Davis,user19@email.com,2022-03-21 00:00:00,Allentown,Pennsylvania,United States
+CUST00021,John Jones,user20@email.com,2020-10-12 00:00:00,Atlanta,Georgia,United States
+CUST00022,William Jones,user21@email.com,2023-04-12 00:00:00,Raleigh,North Carolina,United States
+CUST00023,Michael Garcia,user22@email.com,2021-03-25 00:00:00,Detroit,Michigan,United States
+CUST00024,Linda Johnson,user23@email.com,2020-04-06 00:00:00,Charlotte,North Carolina,United States
+CUST00025,John Miller,user24@email.com,2023-05-06 00:00:00,Miami,Florida,United States
+CUST00026,Michael Martinez,user25@email.com,2022-08-16 00:00:00,Cincinnati,Ohio,United States
+CUST00027,William Smith,user26@email.com,2023-10-25 00:00:00,Naperville,Illinois,United States
+CUST00028,William Jones,user27@email.com,2023-08-05 00:00:00,Austin,Texas,United States
+CUST00029,Robert Miller,user28@email.com,2020-11-19 00:00:00,San Antonio,Texas,United States
+CUST00030,Robert Rodriguez,user29@email.com,2020-12-31 00:00:00,Los Angeles,California,United States
+CUST00031,William Martinez,user30@email.com,2021-02-11 00:00:00,Chicago,Illinois,United States
+CUST00032,John Rodriguez,user31@email.com,2022-12-22 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00033,Jennifer Davis,user32@email.com,2020-02-09 00:00:00,Detroit,Michigan,United States
+CUST00034,Robert Brown,user33@email.com,2020-04-28 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00035,Mary Johnson,user34@email.com,2022-09-22 00:00:00,Detroit,Michigan,United States
+CUST00036,John Williams,user35@email.com,2023-09-13 00:00:00,Raleigh,North Carolina,United States
+CUST00037,John Jones,user36@email.com,2022-12-16 00:00:00,Greensboro,North Carolina,United States
+CUST00038,Patricia Rodriguez,user37@email.com,2023-11-13 00:00:00,Columbus,Ohio,United States
+CUST00039,Michael Garcia,user38@email.com,2022-06-16 00:00:00,Naperville,Illinois,United States
+CUST00040,Mary Brown,user39@email.com,2021-04-05 00:00:00,Atlanta,Georgia,United States
+CUST00041,James Martinez,user40@email.com,2023-02-08 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00042,Patricia Smith,user41@email.com,2020-05-25 00:00:00,Warren,Michigan,United States
+CUST00043,Patricia Johnson,user42@email.com,2020-03-05 00:00:00,San Francisco,California,United States
+CUST00044,William Brown,user43@email.com,2021-07-24 00:00:00,San Antonio,Texas,United States
+CUST00045,William Williams,user44@email.com,2023-03-15 00:00:00,Rochester,New York,United States
+CUST00046,Patricia Davis,user45@email.com,2022-04-13 00:00:00,Atlanta,Georgia,United States
+CUST00047,Mary Miller,user46@email.com,2021-12-26 00:00:00,San Antonio,Texas,United States
+CUST00048,Linda Smith,user47@email.com,2023-10-11 00:00:00,Cincinnati,Ohio,United States
+CUST00049,James Miller,user48@email.com,2021-11-25 00:00:00,Houston,Texas,United States
+CUST00050,Patricia Brown,user49@email.com,2023-01-03 00:00:00,Buffalo,New York,United States
+CUST00051,Michael Williams,user50@email.com,2021-07-24 00:00:00,Jacksonville,Florida,United States
+CUST00052,Mary Davis,user51@email.com,2023-02-01 00:00:00,New York City,New York,United States
+CUST00053,William Smith,user52@email.com,2020-07-10 00:00:00,San Diego,California,United States
+CUST00054,Michael Davis,user53@email.com,2022-09-12 00:00:00,Orlando,Florida,United States
+CUST00055,James Williams,user54@email.com,2022-02-15 00:00:00,Columbus,Ohio,United States
+CUST00056,Robert Davis,user55@email.com,2021-08-07 00:00:00,Cleveland,Ohio,United States
+CUST00057,Linda Williams,user56@email.com,2021-01-23 00:00:00,Raleigh,North Carolina,United States
+CUST00058,James Martinez,user57@email.com,2023-01-15 00:00:00,New York City,New York,United States
+CUST00059,James Smith,user58@email.com,2023-04-11 00:00:00,Pittsburgh,Pennsylvania,United States
+CUST00060,William Williams,user59@email.com,2020-04-26 00:00:00,Greensboro,North Carolina,United States
+CUST00061,John Johnson,user60@email.com,2023-05-03 00:00:00,Houston,Texas,United States
+CUST00062,Michael Johnson,user61@email.com,2023-03-12 00:00:00,New York City,New York,United States
+CUST00063,Elizabeth Smith,user62@email.com,2023-06-22 00:00:00,Detroit,Michigan,United States
+CUST00064,Elizabeth Martinez,user63@email.com,2022-12-06 00:00:00,Cleveland,Ohio,United States
+CUST00065,Patricia Garcia,user64@email.com,2021-05-03 00:00:00,Aurora,Illinois,United States
+CUST00066,John Jones,user65@email.com,2022-07-25 00:00:00,Cleveland,Ohio,United States
+CUST00067,James Davis,user66@email.com,2023-06-26 00:00:00,Houston,Texas,United States
+CUST00068,William Brown,user67@email.com,2022-11-02 00:00:00,Austin,Texas,United States
+CUST00069,Jennifer Johnson,user68@email.com,2021-05-15 00:00:00,Tampa,Florida,United States
+CUST00070,John Davis,user69@email.com,2023-01-17 00:00:00,Naperville,Illinois,United States
+CUST00071,Elizabeth Rodriguez,user70@email.com,2020-01-17 00:00:00,Naperville,Illinois,United States
+CUST00072,Robert Johnson,user71@email.com,2020-10-02 00:00:00,Raleigh,North Carolina,United States
+CUST00073,Mary Rodriguez,user72@email.com,2020-11-14 00:00:00,Austin,Texas,United States
+CUST00074,Elizabeth Brown,user73@email.com,2021-12-03 00:00:00,Chicago,Illinois,United States
+CUST00075,William Davis,user74@email.com,2021-05-29 00:00:00,Chicago,Illinois,United States
+CUST00076,Michael Jones,user75@email.com,2020-03-31 00:00:00,Houston,Texas,United States
+CUST00077,John Jones,user76@email.com,2020-11-26 00:00:00,Allentown,Pennsylvania,United States
+CUST00078,William Miller,user77@email.com,2023-02-22 00:00:00,Atlanta,Georgia,United States
+CUST00079,Mary Williams,user78@email.com,2023-01-22 00:00:00,Houston,Texas,United States
+CUST00080,Elizabeth Rodriguez,user79@email.com,2020-10-30 00:00:00,Pittsburgh,Pennsylvania,United States
+CUST00081,James Jones,user80@email.com,2022-01-16 00:00:00,Miami,Florida,United States
+CUST00082,Patricia Brown,user81@email.com,2023-09-27 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00083,William Miller,user82@email.com,2023-06-25 00:00:00,Allentown,Pennsylvania,United States
+CUST00084,Patricia Williams,user83@email.com,2020-12-28 00:00:00,Jacksonville,Florida,United States
+CUST00085,John Garcia,user84@email.com,2022-04-23 00:00:00,San Diego,California,United States
+CUST00086,John Johnson,user85@email.com,2022-02-22 00:00:00,Chicago,Illinois,United States
+CUST00087,Patricia Brown,user86@email.com,2022-07-31 00:00:00,Augusta,Georgia,United States
+CUST00088,Patricia Brown,user87@email.com,2020-02-18 00:00:00,Naperville,Illinois,United States
+CUST00089,Michael Garcia,user88@email.com,2021-07-24 00:00:00,New York City,New York,United States
+CUST00090,Jennifer Rodriguez,user89@email.com,2022-03-29 00:00:00,Naperville,Illinois,United States
+CUST00091,Jennifer Smith,user90@email.com,2020-08-24 00:00:00,Raleigh,North Carolina,United States
+CUST00092,Elizabeth Jones,user91@email.com,2020-03-19 00:00:00,Miami,Florida,United States
+CUST00093,Michael Garcia,user92@email.com,2021-10-04 00:00:00,Grand Rapids,Michigan,United States
+CUST00094,William Johnson,user93@email.com,2022-02-27 00:00:00,Warren,Michigan,United States
+CUST00095,Robert Smith,user94@email.com,2023-12-22 00:00:00,Buffalo,New York,United States
+CUST00096,William Rodriguez,user95@email.com,2023-11-07 00:00:00,San Diego,California,United States
+CUST00097,Michael Johnson,user96@email.com,2023-09-22 00:00:00,Pittsburgh,Pennsylvania,United States
+CUST00098,Jennifer Johnson,user97@email.com,2021-09-07 00:00:00,Warren,Michigan,United States
+CUST00099,Michael Garcia,user98@email.com,2022-04-04 00:00:00,Naperville,Illinois,United States
+CUST00100,William Williams,user99@email.com,2021-01-27 00:00:00,Aurora,Illinois,United States
+CUST00101,John Martinez,user100@email.com,2023-03-11 00:00:00,Cleveland,Ohio,United States
+CUST00102,William Smith,user101@email.com,2021-09-14 00:00:00,Cleveland,Ohio,United States
+CUST00103,Michael Martinez,user102@email.com,2023-05-27 00:00:00,Rochester,New York,United States
+CUST00104,Linda Davis,user103@email.com,2022-06-24 00:00:00,Allentown,Pennsylvania,United States
+CUST00105,William Davis,user104@email.com,2020-12-13 00:00:00,Rochester,New York,United States
+CUST00106,Robert Rodriguez,user105@email.com,2023-09-21 00:00:00,Austin,Texas,United States
+CUST00107,Patricia Jones,user106@email.com,2021-04-05 00:00:00,Dallas,Texas,United States
+CUST00108,James Smith,user107@email.com,2021-05-16 00:00:00,Jacksonville,Florida,United States
+CUST00109,Mary Davis,user108@email.com,2022-04-28 00:00:00,Warren,Michigan,United States
+CUST00110,Patricia Miller,user109@email.com,2022-10-09 00:00:00,Grand Rapids,Michigan,United States
+CUST00111,John Smith,user110@email.com,2020-08-06 00:00:00,Buffalo,New York,United States
+CUST00112,John Rodriguez,user111@email.com,2022-08-09 00:00:00,New York City,New York,United States
+CUST00113,Patricia Johnson,user112@email.com,2022-07-23 00:00:00,Charlotte,North Carolina,United States
+CUST00114,William Rodriguez,user113@email.com,2023-05-04 00:00:00,Augusta,Georgia,United States
+CUST00115,Elizabeth Rodriguez,user114@email.com,2022-05-23 00:00:00,Savannah,Georgia,United States
+CUST00116,John Davis,user115@email.com,2022-07-10 00:00:00,Augusta,Georgia,United States
+CUST00117,Robert Rodriguez,user116@email.com,2022-09-19 00:00:00,Rochester,New York,United States
+CUST00118,Robert Davis,user117@email.com,2020-06-07 00:00:00,Rochester,New York,United States
+CUST00119,Patricia Jones,user118@email.com,2021-11-18 00:00:00,Aurora,Illinois,United States
+CUST00120,Mary Williams,user119@email.com,2020-11-04 00:00:00,Charlotte,North Carolina,United States
+CUST00121,John Brown,user120@email.com,2020-05-11 00:00:00,Cleveland,Ohio,United States
+CUST00122,Jennifer Rodriguez,user121@email.com,2022-08-12 00:00:00,Cleveland,Ohio,United States
+CUST00123,Patricia Miller,user122@email.com,2022-03-08 00:00:00,Los Angeles,California,United States
+CUST00124,Michael Davis,user123@email.com,2020-01-13 00:00:00,Grand Rapids,Michigan,United States
+CUST00125,Michael Miller,user124@email.com,2023-01-07 00:00:00,Naperville,Illinois,United States
+CUST00126,Elizabeth Brown,user125@email.com,2022-09-26 00:00:00,Charlotte,North Carolina,United States
+CUST00127,Michael Davis,user126@email.com,2020-02-29 00:00:00,Aurora,Illinois,United States
+CUST00128,Michael Williams,user127@email.com,2022-08-15 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00129,William Smith,user128@email.com,2022-03-17 00:00:00,Warren,Michigan,United States
+CUST00130,James Johnson,user129@email.com,2023-08-09 00:00:00,Grand Rapids,Michigan,United States
+CUST00131,Linda Williams,user130@email.com,2020-04-12 00:00:00,Tampa,Florida,United States
+CUST00132,Jennifer Brown,user131@email.com,2022-07-20 00:00:00,Cleveland,Ohio,United States
+CUST00133,Michael Jones,user132@email.com,2022-05-13 00:00:00,Pittsburgh,Pennsylvania,United States
+CUST00134,Linda Smith,user133@email.com,2023-01-09 00:00:00,Houston,Texas,United States
+CUST00135,Patricia Johnson,user134@email.com,2023-08-27 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00136,Patricia Brown,user135@email.com,2020-02-11 00:00:00,San Diego,California,United States
+CUST00137,John Davis,user136@email.com,2023-10-03 00:00:00,New York City,New York,United States
+CUST00138,Patricia Davis,user137@email.com,2023-12-03 00:00:00,Grand Rapids,Michigan,United States
+CUST00139,John Martinez,user138@email.com,2023-05-28 00:00:00,Allentown,Pennsylvania,United States
+CUST00140,John Jones,user139@email.com,2020-08-09 00:00:00,Houston,Texas,United States
+CUST00141,Elizabeth Miller,user140@email.com,2022-03-23 00:00:00,Naperville,Illinois,United States
+CUST00142,Mary Martinez,user141@email.com,2023-11-15 00:00:00,Rochester,New York,United States
+CUST00143,Mary Jones,user142@email.com,2023-11-02 00:00:00,Rochester,New York,United States
+CUST00144,Elizabeth Smith,user143@email.com,2021-12-12 00:00:00,San Antonio,Texas,United States
+CUST00145,Mary Rodriguez,user144@email.com,2023-08-19 00:00:00,Pittsburgh,Pennsylvania,United States
+CUST00146,Michael Davis,user145@email.com,2020-08-04 00:00:00,San Jose,California,United States
+CUST00147,Linda Williams,user146@email.com,2022-06-10 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00148,Robert Martinez,user147@email.com,2023-01-07 00:00:00,Raleigh,North Carolina,United States
+CUST00149,Michael Martinez,user148@email.com,2021-07-03 00:00:00,Augusta,Georgia,United States
+CUST00150,Mary Jones,user149@email.com,2022-07-12 00:00:00,New York City,New York,United States
+CUST00151,Elizabeth Martinez,user150@email.com,2023-09-30 00:00:00,Augusta,Georgia,United States
+CUST00152,James Davis,user151@email.com,2021-10-27 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00153,Patricia Garcia,user152@email.com,2021-06-13 00:00:00,Augusta,Georgia,United States
+CUST00154,Elizabeth Jones,user153@email.com,2023-02-12 00:00:00,Chicago,Illinois,United States
+CUST00155,Patricia Johnson,user154@email.com,2021-05-09 00:00:00,Greensboro,North Carolina,United States
+CUST00156,Linda Rodriguez,user155@email.com,2021-05-07 00:00:00,Cincinnati,Ohio,United States
+CUST00157,Linda Davis,user156@email.com,2020-02-05 00:00:00,Atlanta,Georgia,United States
+CUST00158,Patricia Miller,user157@email.com,2023-11-17 00:00:00,Chicago,Illinois,United States
+CUST00159,Elizabeth Garcia,user158@email.com,2022-08-27 00:00:00,Naperville,Illinois,United States
+CUST00160,Jennifer Miller,user159@email.com,2023-02-01 00:00:00,Raleigh,North Carolina,United States
+CUST00161,Linda Jones,user160@email.com,2021-09-19 00:00:00,Pittsburgh,Pennsylvania,United States
+CUST00162,Mary Brown,user161@email.com,2021-10-08 00:00:00,New York City,New York,United States
+CUST00163,John Brown,user162@email.com,2021-03-19 00:00:00,Greensboro,North Carolina,United States
+CUST00164,Robert Martinez,user163@email.com,2022-12-10 00:00:00,Savannah,Georgia,United States
+CUST00165,Mary Brown,user164@email.com,2021-08-29 00:00:00,Chicago,Illinois,United States
+CUST00166,John Jones,user165@email.com,2020-01-29 00:00:00,Allentown,Pennsylvania,United States
+CUST00167,John Jones,user166@email.com,2020-04-03 00:00:00,Charlotte,North Carolina,United States
+CUST00168,Robert Williams,user167@email.com,2023-07-30 00:00:00,Raleigh,North Carolina,United States
+CUST00169,James Martinez,user168@email.com,2021-08-05 00:00:00,San Antonio,Texas,United States
+CUST00170,Linda Garcia,user169@email.com,2021-01-12 00:00:00,Atlanta,Georgia,United States
+CUST00171,Linda Johnson,user170@email.com,2020-05-13 00:00:00,Aurora,Illinois,United States
+CUST00172,Mary Martinez,user171@email.com,2023-07-13 00:00:00,Savannah,Georgia,United States
+CUST00173,John Williams,user172@email.com,2023-02-26 00:00:00,San Francisco,California,United States
+CUST00174,Patricia Johnson,user173@email.com,2023-02-16 00:00:00,San Antonio,Texas,United States
+CUST00175,Elizabeth Martinez,user174@email.com,2021-04-07 00:00:00,Warren,Michigan,United States
+CUST00176,Linda Davis,user175@email.com,2021-08-31 00:00:00,Cincinnati,Ohio,United States
+CUST00177,Robert Martinez,user176@email.com,2023-06-25 00:00:00,Columbus,Ohio,United States
+CUST00178,Mary Brown,user177@email.com,2023-07-05 00:00:00,Detroit,Michigan,United States
+CUST00179,Mary Williams,user178@email.com,2021-05-06 00:00:00,Chicago,Illinois,United States
+CUST00180,Mary Williams,user179@email.com,2020-01-06 00:00:00,Raleigh,North Carolina,United States
+CUST00181,Elizabeth Davis,user180@email.com,2021-08-19 00:00:00,Atlanta,Georgia,United States
+CUST00182,Robert Jones,user181@email.com,2023-12-10 00:00:00,Buffalo,New York,United States
+CUST00183,Patricia Jones,user182@email.com,2023-07-04 00:00:00,Dallas,Texas,United States
+CUST00184,Mary Rodriguez,user183@email.com,2021-04-05 00:00:00,Cincinnati,Ohio,United States
+CUST00185,Robert Williams,user184@email.com,2020-05-26 00:00:00,Miami,Florida,United States
+CUST00186,Robert Martinez,user185@email.com,2023-03-11 00:00:00,Tampa,Florida,United States
+CUST00187,Mary Davis,user186@email.com,2023-11-11 00:00:00,Augusta,Georgia,United States
+CUST00188,Robert Rodriguez,user187@email.com,2023-01-10 00:00:00,Cleveland,Ohio,United States
+CUST00189,Mary Martinez,user188@email.com,2020-03-22 00:00:00,Augusta,Georgia,United States
+CUST00190,Elizabeth Jones,user189@email.com,2020-02-22 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00191,Elizabeth Martinez,user190@email.com,2020-02-12 00:00:00,Rochester,New York,United States
+CUST00192,Elizabeth Smith,user191@email.com,2020-12-24 00:00:00,Aurora,Illinois,United States
+CUST00193,Linda Jones,user192@email.com,2021-01-06 00:00:00,Greensboro,North Carolina,United States
+CUST00194,Linda Johnson,user193@email.com,2022-08-20 00:00:00,Cleveland,Ohio,United States
+CUST00195,Jennifer Garcia,user194@email.com,2023-10-04 00:00:00,Columbus,Ohio,United States
+CUST00196,Jennifer Miller,user195@email.com,2023-11-21 00:00:00,Jacksonville,Florida,United States
+CUST00197,Michael Rodriguez,user196@email.com,2020-03-16 00:00:00,Aurora,Illinois,United States
+CUST00198,Jennifer Jones,user197@email.com,2021-10-24 00:00:00,Houston,Texas,United States
+CUST00199,William Smith,user198@email.com,2023-09-08 00:00:00,Cincinnati,Ohio,United States
+CUST00200,Michael Smith,user199@email.com,2021-01-19 00:00:00,Savannah,Georgia,United States
+CUST00201,Elizabeth Davis,user200@email.com,2023-07-04 00:00:00,Pittsburgh,Pennsylvania,United States
+CUST00202,Patricia Jones,user201@email.com,2023-01-29 00:00:00,San Diego,California,United States
+CUST00203,Linda Davis,user202@email.com,2020-09-05 00:00:00,Chicago,Illinois,United States
+CUST00204,Patricia Williams,user203@email.com,2021-09-28 00:00:00,Warren,Michigan,United States
+CUST00205,William Miller,user204@email.com,2020-07-09 00:00:00,San Diego,California,United States
+CUST00206,Linda Johnson,user205@email.com,2023-08-19 00:00:00,Dallas,Texas,United States
+CUST00207,Robert Rodriguez,user206@email.com,2023-12-15 00:00:00,Augusta,Georgia,United States
+CUST00208,Linda Davis,user207@email.com,2021-05-14 00:00:00,Cleveland,Ohio,United States
+CUST00209,John Miller,user208@email.com,2021-01-25 00:00:00,Greensboro,North Carolina,United States
+CUST00210,John Johnson,user209@email.com,2021-07-19 00:00:00,Raleigh,North Carolina,United States
+CUST00211,William Jones,user210@email.com,2020-01-06 00:00:00,Pittsburgh,Pennsylvania,United States
+CUST00212,Elizabeth Martinez,user211@email.com,2023-09-13 00:00:00,Aurora,Illinois,United States
+CUST00213,Linda Rodriguez,user212@email.com,2022-09-18 00:00:00,Tampa,Florida,United States
+CUST00214,William Rodriguez,user213@email.com,2022-02-11 00:00:00,Pittsburgh,Pennsylvania,United States
+CUST00215,Patricia Brown,user214@email.com,2023-03-17 00:00:00,Pittsburgh,Pennsylvania,United States
+CUST00216,Michael Smith,user215@email.com,2021-10-13 00:00:00,Rochester,New York,United States
+CUST00217,Michael Miller,user216@email.com,2023-09-21 00:00:00,Savannah,Georgia,United States
+CUST00218,Linda Smith,user217@email.com,2020-09-15 00:00:00,Tampa,Florida,United States
+CUST00219,Linda Johnson,user218@email.com,2022-12-13 00:00:00,San Antonio,Texas,United States
+CUST00220,John Miller,user219@email.com,2023-09-02 00:00:00,San Diego,California,United States
+CUST00221,Linda Jones,user220@email.com,2021-11-24 00:00:00,San Antonio,Texas,United States
+CUST00222,Jennifer Rodriguez,user221@email.com,2022-02-17 00:00:00,Austin,Texas,United States
+CUST00223,William Smith,user222@email.com,2023-06-18 00:00:00,Atlanta,Georgia,United States
+CUST00224,Robert Brown,user223@email.com,2020-07-04 00:00:00,Buffalo,New York,United States
+CUST00225,Mary Davis,user224@email.com,2020-12-06 00:00:00,Austin,Texas,United States
+CUST00226,James Garcia,user225@email.com,2020-04-24 00:00:00,San Francisco,California,United States
+CUST00227,Jennifer Miller,user226@email.com,2020-10-25 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00228,Michael Martinez,user227@email.com,2023-10-28 00:00:00,Charlotte,North Carolina,United States
+CUST00229,John Johnson,user228@email.com,2023-06-02 00:00:00,Jacksonville,Florida,United States
+CUST00230,Patricia Davis,user229@email.com,2023-04-09 00:00:00,Detroit,Michigan,United States
+CUST00231,Linda Jones,user230@email.com,2022-07-30 00:00:00,Buffalo,New York,United States
+CUST00232,Linda Jones,user231@email.com,2023-10-19 00:00:00,San Diego,California,United States
+CUST00233,Linda Garcia,user232@email.com,2023-04-18 00:00:00,Austin,Texas,United States
+CUST00234,Robert Davis,user233@email.com,2021-09-10 00:00:00,Columbus,Ohio,United States
+CUST00235,Linda Johnson,user234@email.com,2021-04-30 00:00:00,Cleveland,Ohio,United States
+CUST00236,Jennifer Martinez,user235@email.com,2021-08-28 00:00:00,Warren,Michigan,United States
+CUST00237,James Miller,user236@email.com,2021-07-16 00:00:00,Chicago,Illinois,United States
+CUST00238,James Martinez,user237@email.com,2022-10-14 00:00:00,Grand Rapids,Michigan,United States
+CUST00239,Elizabeth Garcia,user238@email.com,2021-03-24 00:00:00,Rochester,New York,United States
+CUST00240,Elizabeth Jones,user239@email.com,2023-10-20 00:00:00,Rochester,New York,United States
+CUST00241,Mary Smith,user240@email.com,2021-09-24 00:00:00,Jacksonville,Florida,United States
+CUST00242,Elizabeth Garcia,user241@email.com,2020-09-26 00:00:00,Los Angeles,California,United States
+CUST00243,Jennifer Miller,user242@email.com,2020-12-25 00:00:00,Chicago,Illinois,United States
+CUST00244,William Garcia,user243@email.com,2022-12-23 00:00:00,Tampa,Florida,United States
+CUST00245,Robert Davis,user244@email.com,2021-08-27 00:00:00,Tampa,Florida,United States
+CUST00246,Linda Johnson,user245@email.com,2020-10-15 00:00:00,Dallas,Texas,United States
+CUST00247,William Garcia,user246@email.com,2020-07-03 00:00:00,Cleveland,Ohio,United States
+CUST00248,Robert Rodriguez,user247@email.com,2020-09-10 00:00:00,San Jose,California,United States
+CUST00249,Robert Martinez,user248@email.com,2022-02-19 00:00:00,Allentown,Pennsylvania,United States
+CUST00250,Mary Brown,user249@email.com,2022-08-23 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00251,William Garcia,user250@email.com,2023-06-03 00:00:00,Detroit,Michigan,United States
+CUST00252,Linda Jones,user251@email.com,2023-08-22 00:00:00,San Antonio,Texas,United States
+CUST00253,John Smith,user252@email.com,2020-03-17 00:00:00,Austin,Texas,United States
+CUST00254,Mary Johnson,user253@email.com,2021-04-25 00:00:00,Savannah,Georgia,United States
+CUST00255,Michael Davis,user254@email.com,2022-01-29 00:00:00,Jacksonville,Florida,United States
+CUST00256,John Miller,user255@email.com,2023-09-03 00:00:00,Detroit,Michigan,United States
+CUST00257,Elizabeth Miller,user256@email.com,2021-07-26 00:00:00,Atlanta,Georgia,United States
+CUST00258,Patricia Davis,user257@email.com,2022-06-29 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00259,Mary Garcia,user258@email.com,2023-01-20 00:00:00,Allentown,Pennsylvania,United States
+CUST00260,James Miller,user259@email.com,2021-07-19 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00261,Linda Johnson,user260@email.com,2023-09-19 00:00:00,Dallas,Texas,United States
+CUST00262,James Smith,user261@email.com,2021-11-14 00:00:00,Detroit,Michigan,United States
+CUST00263,Elizabeth Brown,user262@email.com,2020-05-20 00:00:00,Orlando,Florida,United States
+CUST00264,Patricia Brown,user263@email.com,2021-11-03 00:00:00,Detroit,Michigan,United States
+CUST00265,James Jones,user264@email.com,2020-10-23 00:00:00,Detroit,Michigan,United States
+CUST00266,Robert Williams,user265@email.com,2020-08-13 00:00:00,Greensboro,North Carolina,United States
+CUST00267,John Smith,user266@email.com,2022-01-03 00:00:00,San Diego,California,United States
+CUST00268,Jennifer Smith,user267@email.com,2020-12-22 00:00:00,Grand Rapids,Michigan,United States
+CUST00269,John Miller,user268@email.com,2022-12-13 00:00:00,Los Angeles,California,United States
+CUST00270,Linda Davis,user269@email.com,2022-01-11 00:00:00,Houston,Texas,United States
+CUST00271,William Brown,user270@email.com,2023-06-13 00:00:00,Atlanta,Georgia,United States
+CUST00272,Robert Davis,user271@email.com,2023-08-10 00:00:00,Charlotte,North Carolina,United States
+CUST00273,Linda Miller,user272@email.com,2022-05-23 00:00:00,Los Angeles,California,United States
+CUST00274,Linda Johnson,user273@email.com,2020-06-14 00:00:00,Augusta,Georgia,United States
+CUST00275,John Johnson,user274@email.com,2020-09-15 00:00:00,Grand Rapids,Michigan,United States
+CUST00276,Elizabeth Rodriguez,user275@email.com,2023-12-29 00:00:00,Grand Rapids,Michigan,United States
+CUST00277,Elizabeth Rodriguez,user276@email.com,2021-08-26 00:00:00,Cleveland,Ohio,United States
+CUST00278,Elizabeth Miller,user277@email.com,2020-07-22 00:00:00,Greensboro,North Carolina,United States
+CUST00279,William Brown,user278@email.com,2022-05-30 00:00:00,San Antonio,Texas,United States
+CUST00280,Michael Garcia,user279@email.com,2022-07-17 00:00:00,Buffalo,New York,United States
+CUST00281,Mary Garcia,user280@email.com,2022-05-24 00:00:00,Cleveland,Ohio,United States
+CUST00282,Jennifer Williams,user281@email.com,2023-11-07 00:00:00,Aurora,Illinois,United States
+CUST00283,Mary Johnson,user282@email.com,2020-07-09 00:00:00,San Antonio,Texas,United States
+CUST00284,Jennifer Williams,user283@email.com,2023-02-13 00:00:00,Houston,Texas,United States
+CUST00285,William Rodriguez,user284@email.com,2021-11-06 00:00:00,Warren,Michigan,United States
+CUST00286,Michael Garcia,user285@email.com,2023-09-24 00:00:00,San Antonio,Texas,United States
+CUST00287,Robert Martinez,user286@email.com,2021-10-01 00:00:00,San Francisco,California,United States
+CUST00288,Elizabeth Rodriguez,user287@email.com,2021-03-11 00:00:00,Dallas,Texas,United States
+CUST00289,Patricia Johnson,user288@email.com,2021-12-18 00:00:00,Savannah,Georgia,United States
+CUST00290,Mary Jones,user289@email.com,2023-03-21 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00291,William Martinez,user290@email.com,2023-06-10 00:00:00,Cincinnati,Ohio,United States
+CUST00292,James Martinez,user291@email.com,2023-09-09 00:00:00,Greensboro,North Carolina,United States
+CUST00293,James Williams,user292@email.com,2021-07-13 00:00:00,Naperville,Illinois,United States
+CUST00294,Jennifer Garcia,user293@email.com,2020-01-13 00:00:00,Chicago,Illinois,United States
+CUST00295,Elizabeth Miller,user294@email.com,2020-05-22 00:00:00,Orlando,Florida,United States
+CUST00296,Mary Rodriguez,user295@email.com,2021-03-16 00:00:00,San Jose,California,United States
+CUST00297,Linda Garcia,user296@email.com,2020-11-18 00:00:00,Cleveland,Ohio,United States
+CUST00298,Jennifer Martinez,user297@email.com,2023-05-06 00:00:00,Chicago,Illinois,United States
+CUST00299,John Williams,user298@email.com,2023-06-19 00:00:00,Los Angeles,California,United States
+CUST00300,Robert Davis,user299@email.com,2023-09-17 00:00:00,San Antonio,Texas,United States
+CUST00301,Elizabeth Davis,user300@email.com,2022-04-28 00:00:00,Augusta,Georgia,United States
+CUST00302,William Johnson,user301@email.com,2021-12-07 00:00:00,Buffalo,New York,United States
+CUST00303,Robert Martinez,user302@email.com,2022-09-23 00:00:00,Austin,Texas,United States
+CUST00304,Patricia Miller,user303@email.com,2023-05-12 00:00:00,Los Angeles,California,United States
+CUST00305,Patricia Jones,user304@email.com,2021-03-08 00:00:00,San Diego,California,United States
+CUST00306,Robert Garcia,user305@email.com,2020-09-02 00:00:00,Chicago,Illinois,United States
+CUST00307,Michael Williams,user306@email.com,2020-09-21 00:00:00,Augusta,Georgia,United States
+CUST00308,Patricia Rodriguez,user307@email.com,2023-02-18 00:00:00,Greensboro,North Carolina,United States
+CUST00309,Mary Miller,user308@email.com,2020-03-27 00:00:00,Pittsburgh,Pennsylvania,United States
+CUST00310,Linda Johnson,user309@email.com,2021-10-03 00:00:00,San Jose,California,United States
+CUST00311,Michael Miller,user310@email.com,2021-08-15 00:00:00,Detroit,Michigan,United States
+CUST00312,James Garcia,user311@email.com,2020-12-17 00:00:00,Cincinnati,Ohio,United States
+CUST00313,Jennifer Johnson,user312@email.com,2022-06-13 00:00:00,Atlanta,Georgia,United States
+CUST00314,Michael Martinez,user313@email.com,2022-03-31 00:00:00,Rochester,New York,United States
+CUST00315,Michael Jones,user314@email.com,2021-11-26 00:00:00,Dallas,Texas,United States
+CUST00316,John Johnson,user315@email.com,2022-11-11 00:00:00,Allentown,Pennsylvania,United States
+CUST00317,William Rodriguez,user316@email.com,2021-02-01 00:00:00,Austin,Texas,United States
+CUST00318,John Brown,user317@email.com,2020-07-29 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00319,Patricia Williams,user318@email.com,2023-05-18 00:00:00,Chicago,Illinois,United States
+CUST00320,John Davis,user319@email.com,2022-08-08 00:00:00,San Antonio,Texas,United States
+CUST00321,Elizabeth Garcia,user320@email.com,2023-07-08 00:00:00,Grand Rapids,Michigan,United States
+CUST00322,Linda Johnson,user321@email.com,2022-08-18 00:00:00,Jacksonville,Florida,United States
+CUST00323,Robert Martinez,user322@email.com,2020-04-25 00:00:00,Aurora,Illinois,United States
+CUST00324,Mary Jones,user323@email.com,2022-08-03 00:00:00,Raleigh,North Carolina,United States
+CUST00325,James Garcia,user324@email.com,2021-08-10 00:00:00,Los Angeles,California,United States
+CUST00326,Elizabeth Martinez,user325@email.com,2022-11-04 00:00:00,San Antonio,Texas,United States
+CUST00327,Elizabeth Rodriguez,user326@email.com,2020-03-25 00:00:00,Augusta,Georgia,United States
+CUST00328,Patricia Garcia,user327@email.com,2023-05-24 00:00:00,Grand Rapids,Michigan,United States
+CUST00329,John Smith,user328@email.com,2022-07-11 00:00:00,Charlotte,North Carolina,United States
+CUST00330,Mary Rodriguez,user329@email.com,2023-08-16 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00331,Patricia Davis,user330@email.com,2022-06-18 00:00:00,San Diego,California,United States
+CUST00332,Jennifer Jones,user331@email.com,2022-03-04 00:00:00,Pittsburgh,Pennsylvania,United States
+CUST00333,Elizabeth Smith,user332@email.com,2023-07-16 00:00:00,Allentown,Pennsylvania,United States
+CUST00334,Mary Garcia,user333@email.com,2020-07-12 00:00:00,Allentown,Pennsylvania,United States
+CUST00335,Robert Jones,user334@email.com,2023-09-06 00:00:00,Cincinnati,Ohio,United States
+CUST00336,Jennifer Johnson,user335@email.com,2023-04-08 00:00:00,Orlando,Florida,United States
+CUST00337,Robert Miller,user336@email.com,2020-09-21 00:00:00,Allentown,Pennsylvania,United States
+CUST00338,Robert Rodriguez,user337@email.com,2022-02-10 00:00:00,Austin,Texas,United States
+CUST00339,William Johnson,user338@email.com,2023-08-16 00:00:00,Jacksonville,Florida,United States
+CUST00340,Jennifer Smith,user339@email.com,2022-01-12 00:00:00,Raleigh,North Carolina,United States
+CUST00341,Patricia Garcia,user340@email.com,2022-09-22 00:00:00,Orlando,Florida,United States
+CUST00342,John Williams,user341@email.com,2020-06-07 00:00:00,Buffalo,New York,United States
+CUST00343,William Rodriguez,user342@email.com,2022-12-14 00:00:00,Houston,Texas,United States
+CUST00344,Elizabeth Williams,user343@email.com,2023-05-08 00:00:00,Pittsburgh,Pennsylvania,United States
+CUST00345,John Williams,user344@email.com,2023-11-19 00:00:00,Orlando,Florida,United States
+CUST00346,James Miller,user345@email.com,2022-01-16 00:00:00,Savannah,Georgia,United States
+CUST00347,Linda Martinez,user346@email.com,2021-08-06 00:00:00,Rochester,New York,United States
+CUST00348,Patricia Rodriguez,user347@email.com,2021-05-04 00:00:00,Augusta,Georgia,United States
+CUST00349,Patricia Garcia,user348@email.com,2023-10-21 00:00:00,Savannah,Georgia,United States
+CUST00350,Linda Jones,user349@email.com,2022-02-21 00:00:00,Savannah,Georgia,United States
+CUST00351,Michael Williams,user350@email.com,2021-02-12 00:00:00,Greensboro,North Carolina,United States
+CUST00352,Robert Smith,user351@email.com,2023-08-06 00:00:00,Jacksonville,Florida,United States
+CUST00353,William Johnson,user352@email.com,2023-12-27 00:00:00,Allentown,Pennsylvania,United States
+CUST00354,Robert Johnson,user353@email.com,2020-11-24 00:00:00,Austin,Texas,United States
+CUST00355,William Williams,user354@email.com,2022-06-14 00:00:00,Atlanta,Georgia,United States
+CUST00356,Linda Garcia,user355@email.com,2020-02-24 00:00:00,Buffalo,New York,United States
+CUST00357,Michael Rodriguez,user356@email.com,2022-02-04 00:00:00,San Diego,California,United States
+CUST00358,Mary Garcia,user357@email.com,2021-04-04 00:00:00,Columbus,Ohio,United States
+CUST00359,Mary Garcia,user358@email.com,2020-10-26 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00360,Robert Davis,user359@email.com,2023-11-26 00:00:00,San Diego,California,United States
+CUST00361,Linda Martinez,user360@email.com,2020-01-11 00:00:00,Atlanta,Georgia,United States
+CUST00362,Robert Brown,user361@email.com,2020-11-02 00:00:00,San Jose,California,United States
+CUST00363,Robert Brown,user362@email.com,2021-09-08 00:00:00,Houston,Texas,United States
+CUST00364,Patricia Miller,user363@email.com,2023-08-01 00:00:00,San Jose,California,United States
+CUST00365,Mary Davis,user364@email.com,2023-05-07 00:00:00,Houston,Texas,United States
+CUST00366,Elizabeth Brown,user365@email.com,2020-10-21 00:00:00,Raleigh,North Carolina,United States
+CUST00367,James Martinez,user366@email.com,2021-12-23 00:00:00,Columbus,Ohio,United States
+CUST00368,Michael Williams,user367@email.com,2023-09-22 00:00:00,Warren,Michigan,United States
+CUST00369,William Garcia,user368@email.com,2020-05-18 00:00:00,Houston,Texas,United States
+CUST00370,Linda Smith,user369@email.com,2023-07-25 00:00:00,Cleveland,Ohio,United States
+CUST00371,Robert Smith,user370@email.com,2022-01-01 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00372,Patricia Johnson,user371@email.com,2023-04-06 00:00:00,Allentown,Pennsylvania,United States
+CUST00373,John Smith,user372@email.com,2021-12-22 00:00:00,Allentown,Pennsylvania,United States
+CUST00374,John Davis,user373@email.com,2023-11-25 00:00:00,Pittsburgh,Pennsylvania,United States
+CUST00375,John Johnson,user374@email.com,2022-07-26 00:00:00,Miami,Florida,United States
+CUST00376,Patricia Smith,user375@email.com,2021-02-12 00:00:00,Chicago,Illinois,United States
+CUST00377,Robert Rodriguez,user376@email.com,2022-03-26 00:00:00,Allentown,Pennsylvania,United States
+CUST00378,Robert Smith,user377@email.com,2023-08-17 00:00:00,Atlanta,Georgia,United States
+CUST00379,Jennifer Smith,user378@email.com,2023-09-04 00:00:00,Aurora,Illinois,United States
+CUST00380,Mary Garcia,user379@email.com,2022-06-13 00:00:00,Aurora,Illinois,United States
+CUST00381,Michael Garcia,user380@email.com,2021-01-17 00:00:00,Augusta,Georgia,United States
+CUST00382,Jennifer Rodriguez,user381@email.com,2021-06-30 00:00:00,Atlanta,Georgia,United States
+CUST00383,Mary Miller,user382@email.com,2023-05-18 00:00:00,Columbus,Ohio,United States
+CUST00384,Robert Garcia,user383@email.com,2020-07-29 00:00:00,Charlotte,North Carolina,United States
+CUST00385,Robert Jones,user384@email.com,2022-07-02 00:00:00,Allentown,Pennsylvania,United States
+CUST00386,John Davis,user385@email.com,2021-12-20 00:00:00,Cleveland,Ohio,United States
+CUST00387,Jennifer Martinez,user386@email.com,2022-06-09 00:00:00,San Francisco,California,United States
+CUST00388,Mary Miller,user387@email.com,2022-01-14 00:00:00,San Diego,California,United States
+CUST00389,John Martinez,user388@email.com,2023-10-20 00:00:00,San Jose,California,United States
+CUST00390,John Johnson,user389@email.com,2021-04-28 00:00:00,San Francisco,California,United States
+CUST00391,Michael Martinez,user390@email.com,2020-03-07 00:00:00,Allentown,Pennsylvania,United States
+CUST00392,Linda Garcia,user391@email.com,2022-01-31 00:00:00,Jacksonville,Florida,United States
+CUST00393,Elizabeth Williams,user392@email.com,2022-12-20 00:00:00,Austin,Texas,United States
+CUST00394,Jennifer Jones,user393@email.com,2021-05-26 00:00:00,Columbus,Ohio,United States
+CUST00395,John Davis,user394@email.com,2022-11-26 00:00:00,San Jose,California,United States
+CUST00396,Mary Jones,user395@email.com,2021-06-17 00:00:00,Greensboro,North Carolina,United States
+CUST00397,Patricia Martinez,user396@email.com,2021-08-07 00:00:00,Savannah,Georgia,United States
+CUST00398,Patricia Johnson,user397@email.com,2020-10-04 00:00:00,Atlanta,Georgia,United States
+CUST00399,John Davis,user398@email.com,2020-06-28 00:00:00,Savannah,Georgia,United States
+CUST00400,Jennifer Johnson,user399@email.com,2023-01-31 00:00:00,Allentown,Pennsylvania,United States
+CUST00401,Robert Williams,user400@email.com,2023-12-28 00:00:00,Naperville,Illinois,United States
+CUST00402,Jennifer Rodriguez,user401@email.com,2021-04-04 00:00:00,Miami,Florida,United States
+CUST00403,John Brown,user402@email.com,2022-10-08 00:00:00,New York City,New York,United States
+CUST00404,William Martinez,user403@email.com,2022-01-25 00:00:00,Pittsburgh,Pennsylvania,United States
+CUST00405,John Martinez,user404@email.com,2020-06-25 00:00:00,Charlotte,North Carolina,United States
+CUST00406,Michael Davis,user405@email.com,2022-12-12 00:00:00,Aurora,Illinois,United States
+CUST00407,Elizabeth Johnson,user406@email.com,2020-09-13 00:00:00,Cleveland,Ohio,United States
+CUST00408,Linda Davis,user407@email.com,2023-10-24 00:00:00,Austin,Texas,United States
+CUST00409,William Martinez,user408@email.com,2021-01-07 00:00:00,Orlando,Florida,United States
+CUST00410,William Smith,user409@email.com,2020-09-11 00:00:00,Cincinnati,Ohio,United States
+CUST00411,Robert Williams,user410@email.com,2020-11-27 00:00:00,Tampa,Florida,United States
+CUST00412,Jennifer Rodriguez,user411@email.com,2021-08-04 00:00:00,New York City,New York,United States
+CUST00413,Patricia Rodriguez,user412@email.com,2021-07-16 00:00:00,Chicago,Illinois,United States
+CUST00414,Elizabeth Rodriguez,user413@email.com,2020-07-10 00:00:00,Naperville,Illinois,United States
+CUST00415,Elizabeth Martinez,user414@email.com,2020-11-11 00:00:00,Orlando,Florida,United States
+CUST00416,Elizabeth Garcia,user415@email.com,2023-02-28 00:00:00,Detroit,Michigan,United States
+CUST00417,Mary Smith,user416@email.com,2023-08-06 00:00:00,San Francisco,California,United States
+CUST00418,Elizabeth Miller,user417@email.com,2023-06-19 00:00:00,Rochester,New York,United States
+CUST00419,Linda Rodriguez,user418@email.com,2021-08-16 00:00:00,San Francisco,California,United States
+CUST00420,Patricia Miller,user419@email.com,2021-09-01 00:00:00,Augusta,Georgia,United States
+CUST00421,James Williams,user420@email.com,2022-06-19 00:00:00,San Antonio,Texas,United States
+CUST00422,Linda Brown,user421@email.com,2021-11-27 00:00:00,Savannah,Georgia,United States
+CUST00423,Jennifer Garcia,user422@email.com,2021-12-08 00:00:00,Jacksonville,Florida,United States
+CUST00424,Jennifer Rodriguez,user423@email.com,2023-02-24 00:00:00,Miami,Florida,United States
+CUST00425,Patricia Davis,user424@email.com,2020-09-07 00:00:00,Pittsburgh,Pennsylvania,United States
+CUST00426,Patricia Williams,user425@email.com,2020-07-17 00:00:00,Atlanta,Georgia,United States
+CUST00427,Michael Martinez,user426@email.com,2022-05-06 00:00:00,Chicago,Illinois,United States
+CUST00428,Jennifer Martinez,user427@email.com,2021-10-02 00:00:00,Orlando,Florida,United States
+CUST00429,Linda Rodriguez,user428@email.com,2022-08-14 00:00:00,Jacksonville,Florida,United States
+CUST00430,Linda Smith,user429@email.com,2020-07-03 00:00:00,Aurora,Illinois,United States
+CUST00431,Linda Brown,user430@email.com,2021-03-16 00:00:00,Greensboro,North Carolina,United States
+CUST00432,James Smith,user431@email.com,2021-07-30 00:00:00,Pittsburgh,Pennsylvania,United States
+CUST00433,Linda Jones,user432@email.com,2023-01-04 00:00:00,Detroit,Michigan,United States
+CUST00434,Michael Williams,user433@email.com,2021-06-25 00:00:00,Austin,Texas,United States
+CUST00435,Jennifer Smith,user434@email.com,2022-03-31 00:00:00,Columbus,Ohio,United States
+CUST00436,William Brown,user435@email.com,2022-01-12 00:00:00,Warren,Michigan,United States
+CUST00437,Mary Miller,user436@email.com,2022-10-29 00:00:00,Aurora,Illinois,United States
+CUST00438,Robert Martinez,user437@email.com,2023-10-25 00:00:00,Greensboro,North Carolina,United States
+CUST00439,John Johnson,user438@email.com,2022-03-17 00:00:00,Austin,Texas,United States
+CUST00440,William Garcia,user439@email.com,2020-10-22 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00441,William Miller,user440@email.com,2022-10-21 00:00:00,Detroit,Michigan,United States
+CUST00442,James Williams,user441@email.com,2021-11-13 00:00:00,San Jose,California,United States
+CUST00443,Linda Williams,user442@email.com,2023-05-26 00:00:00,Greensboro,North Carolina,United States
+CUST00444,Jennifer Martinez,user443@email.com,2021-10-14 00:00:00,Orlando,Florida,United States
+CUST00445,Elizabeth Jones,user444@email.com,2023-04-30 00:00:00,Cleveland,Ohio,United States
+CUST00446,William Rodriguez,user445@email.com,2022-09-30 00:00:00,Greensboro,North Carolina,United States
+CUST00447,Robert Davis,user446@email.com,2020-02-04 00:00:00,Grand Rapids,Michigan,United States
+CUST00448,Mary Miller,user447@email.com,2023-04-10 00:00:00,Pittsburgh,Pennsylvania,United States
+CUST00449,Elizabeth Davis,user448@email.com,2021-06-27 00:00:00,San Diego,California,United States
+CUST00450,Elizabeth Davis,user449@email.com,2020-12-15 00:00:00,San Jose,California,United States
+CUST00451,Patricia Smith,user450@email.com,2023-03-18 00:00:00,Miami,Florida,United States
+CUST00452,James Davis,user451@email.com,2021-10-04 00:00:00,Buffalo,New York,United States
+CUST00453,Michael Brown,user452@email.com,2022-04-20 00:00:00,Jacksonville,Florida,United States
+CUST00454,John Rodriguez,user453@email.com,2021-02-28 00:00:00,San Francisco,California,United States
+CUST00455,William Miller,user454@email.com,2021-10-04 00:00:00,Atlanta,Georgia,United States
+CUST00456,William Garcia,user455@email.com,2023-01-23 00:00:00,Augusta,Georgia,United States
+CUST00457,Elizabeth Davis,user456@email.com,2021-01-28 00:00:00,Chicago,Illinois,United States
+CUST00458,William Jones,user457@email.com,2021-04-05 00:00:00,Aurora,Illinois,United States
+CUST00459,Patricia Davis,user458@email.com,2021-10-11 00:00:00,Aurora,Illinois,United States
+CUST00460,William Jones,user459@email.com,2021-08-12 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00461,William Miller,user460@email.com,2022-03-19 00:00:00,Grand Rapids,Michigan,United States
+CUST00462,Robert Smith,user461@email.com,2021-08-12 00:00:00,Miami,Florida,United States
+CUST00463,Linda Jones,user462@email.com,2022-09-08 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00464,William Jones,user463@email.com,2023-02-25 00:00:00,Rochester,New York,United States
+CUST00465,John Johnson,user464@email.com,2023-06-14 00:00:00,Naperville,Illinois,United States
+CUST00466,Patricia Brown,user465@email.com,2020-04-13 00:00:00,Warren,Michigan,United States
+CUST00467,Patricia Brown,user466@email.com,2020-04-17 00:00:00,Charlotte,North Carolina,United States
+CUST00468,Jennifer Davis,user467@email.com,2020-07-24 00:00:00,Cincinnati,Ohio,United States
+CUST00469,James Rodriguez,user468@email.com,2020-11-19 00:00:00,Jacksonville,Florida,United States
+CUST00470,Linda Brown,user469@email.com,2021-08-11 00:00:00,Augusta,Georgia,United States
+CUST00471,James Johnson,user470@email.com,2023-08-28 00:00:00,Naperville,Illinois,United States
+CUST00472,William Smith,user471@email.com,2020-12-24 00:00:00,Buffalo,New York,United States
+CUST00473,James Miller,user472@email.com,2022-10-11 00:00:00,Orlando,Florida,United States
+CUST00474,James Smith,user473@email.com,2021-09-03 00:00:00,Naperville,Illinois,United States
+CUST00475,Mary Garcia,user474@email.com,2021-08-05 00:00:00,Grand Rapids,Michigan,United States
+CUST00476,William Davis,user475@email.com,2020-10-01 00:00:00,Greensboro,North Carolina,United States
+CUST00477,Robert Brown,user476@email.com,2020-08-18 00:00:00,Augusta,Georgia,United States
+CUST00478,Linda Jones,user477@email.com,2021-01-16 00:00:00,Miami,Florida,United States
+CUST00479,Robert Martinez,user478@email.com,2023-10-13 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00480,Elizabeth Miller,user479@email.com,2022-05-25 00:00:00,Tampa,Florida,United States
+CUST00481,Michael Johnson,user480@email.com,2021-01-13 00:00:00,Dallas,Texas,United States
+CUST00482,Jennifer Brown,user481@email.com,2020-01-14 00:00:00,Augusta,Georgia,United States
+CUST00483,Patricia Davis,user482@email.com,2021-06-30 00:00:00,Cleveland,Ohio,United States
+CUST00484,Elizabeth Martinez,user483@email.com,2020-01-24 00:00:00,Aurora,Illinois,United States
+CUST00485,Patricia Smith,user484@email.com,2023-09-29 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00486,Robert Williams,user485@email.com,2022-04-10 00:00:00,Savannah,Georgia,United States
+CUST00487,Robert Johnson,user486@email.com,2023-08-01 00:00:00,Raleigh,North Carolina,United States
+CUST00488,Elizabeth Brown,user487@email.com,2021-03-24 00:00:00,Philadelphia,Pennsylvania,United States
+CUST00489,John Davis,user488@email.com,2023-05-25 00:00:00,Augusta,Georgia,United States
+CUST00490,William Davis,user489@email.com,2023-01-05 00:00:00,Cincinnati,Ohio,United States
+CUST00491,Patricia Martinez,user490@email.com,2020-06-16 00:00:00,Rochester,New York,United States
+CUST00492,William Garcia,user491@email.com,2020-06-08 00:00:00,Savannah,Georgia,United States
+CUST00493,James Rodriguez,user492@email.com,2022-11-01 00:00:00,Dallas,Texas,United States
+CUST00494,William Williams,user493@email.com,2020-12-02 00:00:00,Grand Rapids,Michigan,United States
+CUST00495,Linda Johnson,user494@email.com,2023-10-25 00:00:00,Charlotte,North Carolina,United States
+CUST00496,Linda Johnson,user495@email.com,2022-11-11 00:00:00,Grand Rapids,Michigan,United States
+CUST00497,Linda Williams,user496@email.com,2022-11-17 00:00:00,San Jose,California,United States
+CUST00498,Elizabeth Smith,user497@email.com,2023-02-18 00:00:00,Augusta,Georgia,United States
+CUST00499,James Miller,user498@email.com,2021-06-05 00:00:00,Chicago,Illinois,United States
+CUST00500,Elizabeth Johnson,user499@email.com,2020-04-02 00:00:00,Buffalo,New York,United States
